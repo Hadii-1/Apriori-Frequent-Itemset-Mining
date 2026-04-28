@@ -1,0 +1,20 @@
+Frequent Itemsets (min support = 30%)
+Total Transactions: 5
+========================================
+{ Milk }  Support Count: 4  Support%: 80%
+{ Bacon }  Support Count: 3  Support%: 60%
+{ Bread }  Support Count: 3  Support%: 60%
+{ Carrot }  Support Count: 2  Support%: 40%
+{ Eggs }  Support Count: 2  Support%: 40%
+{ Rice }  Support Count: 2  Support%: 40%
+{ Bread, Carrot }  Support Count: 2  Support%: 40%
+{ Milk, Bacon }  Support Count: 2  Support%: 40%
+{ Milk, Bread }  Support Count: 2  Support%: 40%
+{ Milk, Carrot }  Support Count: 2  Support%: 40%
+{ Milk, Eggs }  Support Count: 2  Support%: 40%
+{ Milk, Rice }  Support Count: 2  Support%: 40%
+{ Rice, Bacon }  Support Count: 2  Support%: 40%
+{ Milk, Bread, Carrot }  Support Count: 2  Support%: 40%
+{ Milk, Rice, Bacon }  Support Count: 2  Support%: 40%
+========================================
+Total Frequent Itemsets Found: 15

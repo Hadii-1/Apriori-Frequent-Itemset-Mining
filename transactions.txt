@@ -1,0 +1,5 @@
+Milk, Bread, Eggs, Carrot
+Rice, Sugar, Milk, Bacon
+Bread, Butter, Bacon
+Milk, Bread, Carrot
+Rice, Milk, Eggs, Bacon
